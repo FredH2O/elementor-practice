@@ -1,0 +1,17 @@
+# WordPress core and config
+wp/wp-config.php
+wp/.htaccess
+
+# Uploads and cache
+wp/wp-content/uploads/
+wp/wp-content/cache/
+wp/wp-content/upgrade/
+
+# Node / Composer stuff (if you use them later)
+node_modules/
+vendor/
+
+# OS / Editor files
+.DS_Store
+*.log
+*.tmp
